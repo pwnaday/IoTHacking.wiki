@@ -8,10 +8,10 @@ I. ASUS TEW-827DRU/A Router
 ![](https://i.imgur.com/tWhc8E4.jpg)
 ### To be clear, the UART pins on the router's pcb are ordered as such:
 ### _
-###   o RX
-###   o TX
-###   o GND
-###   o VCC
+### | o RX
+### | o TX
+### | o GND
+### | o VCC
 ### V
 ## 2. Connecting to serial console
 ### Clone the repository and make sure UART.c/UART.h are configured to connect to the device. Run make to build the binary. A root shell should launch automatically.
